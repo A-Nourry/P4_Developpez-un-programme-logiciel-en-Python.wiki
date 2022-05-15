@@ -21,7 +21,7 @@ allez dans le dossier que vous avez téléchargé
 
 Exemple :
 ```
-C:\BooksOnline>python -m venv env
+C:\>python -m venv env
 ```
 
 
